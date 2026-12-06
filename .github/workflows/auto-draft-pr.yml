@@ -9,6 +9,6 @@ permissions:
 
 jobs:
   draft:
-    uses: PineappleEmperor/release-flow/.github/workflows/auto-draft-pr.yml@8b41d48fc9bd3e7aea1d2ffdde98ca6205fdd16a # v1.0.1
+    uses: PineappleEmperor/release-flow/.github/workflows/auto-draft-pr.yml@372a07e572eb870bf6a29f1cecf1118927dcbb91 # v1.2.0
     secrets:
       release-token: ${{ secrets.RELEASE_TOKEN }}
